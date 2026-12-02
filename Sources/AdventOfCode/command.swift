@@ -25,19 +25,6 @@ struct Runner {
             Day10.self,
             Day11.self,
             Day12.self,
-            Day13.self,
-            Day14.self,
-            Day15.self,
-            Day16.self,
-            Day17.self,
-            Day18.self,
-            Day19.self,
-            Day20.self,
-            Day21.self,
-            Day22.self,
-            Day23.self,
-            Day24.self,
-            Day25.self
         ].forEach { day in
             try runDay(day)
         }
